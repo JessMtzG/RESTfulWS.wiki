@@ -50,16 +50,19 @@ Clases y métodos:
 - deleteFile 
 - uploadFile
 
+
 * DirectoryRest.class 
 - showOptions 
 - getFilesJSON 
 - getFilesXML
+
 
 * NotifyRest.class 
 - showOPtions 
 - getNotificationsJSON 
 - getNotificationsXML 
 - Notify
+
 
 * UserRest.class 
 - getUsersJSON 
@@ -71,6 +74,7 @@ Clases y métodos:
 - update 
 - userIndex 
 - userOptions
+
 
 * IndexRest.class 
 - showOptions 
